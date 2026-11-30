@@ -9,6 +9,7 @@
 [![DPDP Ready](https://img.shields.io/badge/Compliance-DPDP_Ready-orange.svg)](docs/DPDP_COMPLIANCE.md)
 [![Security Policy](https://img.shields.io/badge/Security-Policy_Active-success.svg)](SECURITY.md)
 [![Changelog](https://img.shields.io/badge/Changelog-v0.1.3-blue.svg)](CHANGELOG.md)
+[![Socket Badge](https://badge.socket.dev/npm/package/@aegiscore-ai/core/0.1.3)](https://badge.socket.dev/npm/package/@aegiscore-ai/core/0.1.3)
 
 > **AegisCore** is an open-source reverse-proxy, deterministic invariant policy enclave, and cryptographic WORM audit ledger for autonomous AI agents. It intercepts model tool calls, validates them against strict schemas and deterministic invariants, and only executes approved actions within an isolated boundary.
 

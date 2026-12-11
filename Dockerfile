@@ -33,6 +33,7 @@ LABEL org.opencontainers.image.source="https://github.com/Sandeep-Hipparagi/aegi
       org.opencontainers.image.description="Zero-trust policy enclave for AI agents: fail-closed schema validation, WORM audit ledger, HITL gates, PII sanitizer" \
       org.opencontainers.image.licenses="Apache-2.0" \
       org.opencontainers.image.title="AegisCore" \
+      org.opencontainers.image.url="https://github.com/Sandeep-Hipparagi/aegis-core" \
       org.opencontainers.image.version="0.1.3"
 
 # Create unprivileged application user

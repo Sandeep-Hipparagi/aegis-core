@@ -33,6 +33,10 @@
     "url": "https://github.com/Sandeep-Hipparagi/aegis-core.git",
     "directory": "sdk"
   },
+  "homepage": "https://github.com/Sandeep-Hipparagi/aegis-core/tree/main/sdk#readme",
+  "bugs": {
+    "url": "https://github.com/Sandeep-Hipparagi/aegis-core/issues"
+  },
   "author": "Sandeep Hipparagi & AegisCore Contributors",
   "license": "Apache-2.0"
 }
